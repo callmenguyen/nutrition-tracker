@@ -4,15 +4,15 @@ requires-python = ">=3.12"
 
 [[package]]
 name = "appium-python-client"
-version = "6.1.7"
+version = "6.5.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "selenium" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4f/9c/6ff213ea3086b144e6554f0398a60807f4489ba3cd6518ef08995fdaa9fa/appium_python_client-6.1.7.tar.gz", hash = "sha256:507f6b2b0ea21c8ece2b5ad3318fc12dde35c041a52456868ae81261cc24ea1a", size = 253353, upload-time = "2026-11-14T21:06:34.604Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/24/74/4f55ade8ee92f588060d501a98b00a06ff5ca4f6c75479908eff436cfeca/appium_python_client-6.5.2.tar.gz", hash = "sha256:497a956d28052b574e6362b2a3f3a06bc282b76ca34c66c651b5ac9794f51234", size = 260609, upload-time = "2026-11-27T07:55:30.963Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cd/5a/e529f73d06a9e5ba2e1a79719bab73a109aa9d4267f2c2a81c275af48d51/appium_python_client-6.1.7-py3-none-any.whl", hash = "sha256:af71c9fddbfd06c33556875b83dca4c23127d05aadedc75baf7b53c1746950b0", size = 344891, upload-time = "2026-11-14T21:06:32.782Z" },
+    { url = "https://files.pythonhosted.org/packages/a1/95/784553eb0045cd6196adc7ef69afe7022173e132e0c842de9e19c8bedf63/appium_python_client-6.5.2-py3-none-any.whl", hash = "sha256:4ef547de4f24261188652cafea47442719df6bee55a387de110c0c193bb56ad1", size = 362859, upload-time = "2026-11-27T07:55:29.448Z" },
 ]
 
 [[package]]
